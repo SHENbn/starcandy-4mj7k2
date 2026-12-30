@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#171430">
+<meta name="color-scheme" content="dark">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'; frame-src 'none'; connect-src 'self'; font-src data:; img-src 'self' blob: data:; script-src 'sha256-HDByAn4tMpDSkhKjzBd/Ovi7S9kR+r8uYjrpFiJbMD8=' 'sha256-EIz1loYZYZ5BtrJx5I1ohWmg5BuQRvp5E2WiaSvTCrs='; script-src-attr 'none'; style-src 'unsafe-inline'; style-src-elem 'sha256-ijnP+FBepWTL0BkKCfW9V8tcyyXZU9aXJSGUFM1xvSw=' 'sha256-Aj2C6rvJwJtKth3kvoo9qhmxfgBYIOHlBLz4kjNwbPU='; worker-src 'self' blob:; media-src blob: data:; manifest-src 'self'">
+<meta name="screen-orientation" content="portrait">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="星糖夜铺">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="mobile-web-app-capable" content="yes">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" href="./star-192.png">
+<link rel="apple-touch-icon" href="./apple-touch-icon.png">
+<title>星糖夜铺</title>
+<style id="lobbyStyle">
+*{box-sizing:border-box}html,body{margin:0;min-height:100%;background:#141027;color:#fff0d9;font:16px/1.6 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}
+body{background:radial-gradient(ellipse 94% 65% at 50% 23%,#48244990,transparent 82%),radial-gradient(ellipse 100% 40% at 50% 100%,#3320439e,transparent),#141027;display:grid;place-items:center;min-height:100vh;min-height:100svh;overflow-x:hidden}
+main{width:min(85%,348px);display:grid;justify-items:center;text-align:center;padding:max(38px,env(safe-area-inset-top)) 0 max(24px,env(safe-area-inset-bottom))}
+[hidden]{display:none!important}.art{isolation:isolate;position:relative;width:clamp(142px,26vh,224px);aspect-ratio:1;margin:0 auto 15px}
+.art img{display:block;width:100%;height:100%;object-fit:cover;border-radius:50%;box-shadow:0 14px 46px #09031c80}
+.art:before,.art:after{content:"";position:absolute;border:1px solid #ffd6987a;border-radius:50%;z-index:1;inset:-6px}
+.art:after{inset:-13px;border-color:#edb78c38}
+.art i{display:block;position:absolute;top:50%;width:15px;height:21px;transform:translateY(-50%);clip-path:polygon(50% 0,60% 37%,100% 50%,60% 60%,50% 100%,40% 60%,0 50%,40% 37%);background:#fff0bc;z-index:2;animation:glow 3.8s ease-in-out infinite alternate}
+.art i:first-child{left:-18px}.art i:last-child{right:-18px;animation-delay:-2s}
+h1{font:600 clamp(26px,4vh,34px)/1.45 "Songti SC",STSong,SimSun,serif;letter-spacing:.18em;text-indent:.18em;margin:14px 0 23px;color:#ffe7bd}
+form{width:100%;text-align:left}label,button,input{font:inherit}label[for="pass"]{display:block;font-size:15px;margin:0 0 7px 4px;color:#f8d9c3}
+input#pass{width:100%;height:52px;min-width:0;padding:0 15px 0 16px;border-radius:15px;border:1px solid #e7bb9b83;color:#fff9ef;appearance:none;background:#100c22;letter-spacing:.05em}
+input#pass::placeholder{color:#b9aac1;letter-spacing:0}input:focus-visible,button:focus-visible{outline:2px solid #ffdfa7;outline-offset:4px}
+.save{display:flex;align-items:center;gap:8px;color:#eadde9;min-height:52px;width:max-content;font-size:15px;cursor:pointer}
+.save input{accent-color:#ffb9b8;width:18px;height:18px;margin-left:4px}
+button{cursor:pointer;border:0;color:#471a2a;background:linear-gradient(#ffead2,#ffbdac);border-radius:28px;min-height:51px;width:100%;box-shadow:inset 0 0 0 1px #ffdcc1,0 7px 22px #0e0a225e;font-weight:600;letter-spacing:.12em}
+button:active{transform:scale(.982)}button[disabled]{opacity:.7;cursor:wait}
+#message{font-size:15px;min-height:26px;margin:12px auto 0;line-height:1.6;color:#e1ccde;max-width:22em}#message[data-error="yes"]{color:#ffc7aa}
+aside{font-size:14px;color:#d9c6dc;line-height:1.8;margin:16px 0 0;text-wrap:balance}aside strong{color:#f6d3af;font-weight:500}
+body[data-stage="loading"] form,body[data-stage="loading"] aside{display:none}body[data-stage="loading"] img{animation:breathe 2s infinite alternate ease-in-out}
+@keyframes glow{to{opacity:.45}}@keyframes breathe{to{filter:brightness(1.12)}}@media(max-height:685px){.art{width:138px}h1{margin:6px auto 12px}main{padding-top:max(26px,env(safe-area-inset-top))}aside{margin:8px auto 0}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body data-stage="loading">
+<main>
+<div class="art" aria-hidden="true"><i></i><img src="./star-512.png" width="224" height="224" alt=""><i></i></div>
+<h1>星糖夜铺</h1>
+<form id="unlock" autocomplete="off">
+<label for="pass">游戏钥匙</label>
+<input type="password" id="pass" inputmode="text" maxlength="95" required spellcheck="false" placeholder="粘贴专属游戏钥匙" autocomplete="off" autocapitalize="none" autocorrect="off" enterkeyhint="go" aria-describedby="message">
+<label class="save"><input type="checkbox" id="remember">记住这台设备</label>
+<button type="submit" id="unlockBtn">解锁游戏</button>
+</form>
+<p id="message" role="status" aria-live="polite">正在打开…</p>
+<aside id="iphone" hidden>想从桌面玩？先在 Safari 的共享菜单中<br>选<strong>「添加到主屏幕」</strong>，再从新图标解锁。</aside>
+<noscript>请用启用 JavaScript 的 Safari 或 Chrome 打开。</noscript>
+</main>
+<script>'use strict';
+(()=>{
+ const cfg={"iv":"FZZ8sLJXUst17t+V","envelopes":["bxP5GHkHuMu2IgrTpRlUAkCYI3yXhuvGhoBIwcqGWQDs7KIBRWcIUw==","Xo3BhXyIH204t7TNAoTb3MKiWPYKwOrEr5/eYmieIxzRgsrsoH0trQ=="],"digest":"03d92cf7ccdbde21f7f523e2fa9369472f4958d6cefb8d9bf926eac57aad0fce","payload":"salon-03d92cf7ccdbde21.bin","release":"75a240112a2cce906ad6"};
+ const base=new URL('./',location.href).href;
+ const home=navigator.standalone===true||matchMedia('(display-mode: standalone)').matches;
+ const keyStore='starlight '+base;
+ const cacheName='salon-private '+base+' '+cfg.release;
+ const el=id=>document.getElementById(id),form=el('unlock'),field=el('pass'),submit=el('unlockBtn'),remember=el('remember'),message=el('message');
+ const local=location.hostname==='127.0.0.1'||location.hostname==='localhost';
+ const published=location.protocol==='https:'&&location.hostname==='shenbn.github.io'&&!location.port&&
+  (location.pathname==='/starcandy-4mj7k2/'||location.pathname==='/starcandy-4mj7k2/index.html');
+ // Never ask for a key when embedded, mirrored or running from an unexpected location.
+ if(window.top!==window.self||(!local&&!published)||!isSecureContext){
+  form.remove();message.textContent='请从手机桌面图标或游戏原网址打开。';return
+ }
+ if(location.hash||location.search)history.replaceState(null,'',location.pathname);
+ remember.checked=home;
+ const sw=navigator.serviceWorker,ios=/iPad|iPhone|iPod/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+ const unbase=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
+ const hex=b=>Array.from(new Uint8Array(b),v=>v.toString(16).padStart(2,'0')).join('');
+ let saved=false,active=false,failedMemory=false,busy=false,cacheState='preparing',timer,asked=false;
+ el('iphone').hidden=home||!ios;
+ const alertUser=(t,error=false)=>{message.dataset.error=error?'yes':'no';message.textContent=t};
+ const promptUser=(t='',error=false)=>{
+  busy=false;submit.disabled=false;field.disabled=false;remember.disabled=false;submit.textContent='解锁游戏';
+  document.body.dataset.stage='enter';alertUser(t,error)
+ };
+ // A non-extractable wrapping key is the only persistent credential. No URL or storage contains the typed code.
+ function vault(action,value){
+  return new Promise((resolve,reject)=>{
+   const open=indexedDB.open(keyStore,1);
+   open.onupgradeneeded=()=>open.result.createObjectStore('access');
+   open.onerror=open.onblocked=()=>reject(Error('storage'));
+   open.onsuccess=()=>{
+    const db=open.result;
+    try{
+     const tx=db.transaction('access',action==='read'?'readonly':'readwrite');
+     const box=tx.objectStore('access');
+     const request=action==='read'?box.get('player'):action==='save'?box.put(value,'player'):box.delete('player');
+     tx.oncomplete=()=>{db.close();resolve(request.result)};
+     tx.onerror=tx.onabort=()=>{db.close();reject(Error('storage'))}
+    }catch(e){db.close();reject(e)}
+   }
+  })
+ }
+ async function enterKey(text){
+  const raw=text.replace(/[\s\u200B\uFEFF\-‐‑–—]/g,'');
+  if(!/^[a-f0-9]{32}$/i.test(raw))return null;
+  const data=Uint8Array.from(raw.match(/../g),pair=>parseInt(pair,16));
+  try{return await crypto.subtle.importKey('raw',data,'AES-KW',false,['unwrapKey'])}
+  finally{data.fill(0)}
+ }
+ async function unwrap(k){
+  for(const wrapped of cfg.envelopes){
+   try{return await crypto.subtle.unwrapKey('raw',unbase(wrapped),k,'AES-KW','AES-GCM',false,['decrypt'])}catch{}
+  }
+  return null
+ }
+ async function sealed(){
+  const addr=new URL(cfg.payload,base).href;
+  const verify=async r=>{
+   if(!r||!r.ok)return null;
+   const buf=await r.arrayBuffer();
+   return hex(await crypto.subtle.digest('SHA-256',buf))===cfg.digest?buf:null
+  };
+  try{
+   const hit=await verify(await caches.match(addr,{cacheName}));
+   if(hit)return hit
+  }catch{}
+  const r=await fetch(addr,{cache:'no-store',redirect:'error',credentials:'omit'});
+  const data=await verify(r);
+  if(!data)throw Error('incomplete payload');
+  try{await (await caches.open(cacheName)).put(addr,new Response(data,{headers:{'Content-Type':'application/octet-stream'}}))}catch{}
+  return data
+ }
+ async function boot(k,saveDevice,previous){
+  if(busy||active)return;
+  busy=true;field.disabled=true;submit.disabled=true;remember.disabled=true;
+  try{
+   const appKey=k&&await unwrap(k);
+   if(!appKey){
+    if(previous)await vault('drop').catch(()=>{});
+    promptUser(previous?'请重新输入本机钥匙':'钥匙不匹配，请复制完整的一行。',true);return
+   }
+   alertUser('正在打开…');submit.textContent='正在打开…';
+   const packed=await sealed();
+   const plain=await crypto.subtle.decrypt({name:'AES-GCM',iv:unbase(cfg.iv)},appKey,packed);
+   const data=await new Response(new Blob([plain]).stream().pipeThrough(new DecompressionStream('gzip'))).text();
+   if(saveDevice){
+    try{
+     if(!previous)await vault('save',k);
+     saved=true
+    }catch{failedMemory=true}
+   }
+   mount(data)
+  }catch{
+   if(active)return;
+   promptUser(navigator.onLine===false?'这台设备还没保存完整，请联网打开一次。':'暂时无法加载游戏，请联网后重试。',true)
+  }
+ }
+ function mount(html){
+  const doc=new DOMParser().parseFromString(html,'text/html');
+  const main=doc.body.querySelector('script:not([type]):not([src])'),style=doc.head.querySelector('style');
+  const licenses=doc.querySelectorAll('script#font-license[type="text/plain"]:not([src])');
+  if(!main||!style||!doc.getElementById('game')||licenses.length>1||doc.scripts.length!==1+licenses.length)throw Error('missing application');
+  // The embedded OFL notice is inert text. Preserve it without permitting a second executable script.
+  if(licenses[0]&&doc.head.contains(licenses[0]))document.head.append(licenses[0]);
+  const run=document.createElement('script');
+  run.textContent=main.textContent;main.remove();
+  document.title=doc.title;
+  el('lobbyStyle').replaceWith(style);
+  document.body.removeAttribute('data-stage');
+  document.body.replaceChildren(...Array.from(doc.body.childNodes));
+  active=true;document.body.append(run);
+  attachSettings();startOffline()
+ }
+ const labels={preparing:'正在保存离线内容',ready:'离线内容已保存',updated:'新版已保存，重新打开生效',unavailable:'离线未就绪，请联网后重开'};
+ function attachSettings(){
+  const host=el('panel');
+  const update=()=>{
+   const version=host.querySelector('.versionLine');
+   if(!version||version.querySelector('[data-offline]'))return;
+   const line=document.createElement('span');line.dataset.offline='';line.setAttribute('role','status');
+   line.style.cssText='display:block;margin-top:5px;letter-spacing:normal';
+   version.append(line);
+   const lock=document.createElement('button');
+   lock.type='button';lock.id='lock-device';
+   lock.textContent=saved?'锁定此设备':'结束本次游戏';
+   lock.style.cssText='display:block;min-height:44px;padding:0 20px;margin:6px auto 0;color:#ffdfc7;text-decoration:underline;text-underline-offset:4px;font-size:14px;letter-spacing:normal';
+   lock.onclick=async e=>{
+    e.preventDefault();e.stopPropagation();
+    if(!confirm('确定锁定吗？收藏和设置会保留，未完成的这一轮会结束。下次需要重新输入钥匙。'))return;
+    if(saved)try{await vault('drop')}catch{lock.textContent='锁定失败，请重试';return}
+    if(channel)channel.postMessage('lock');
+    location.reload()
+   };
+   version.append(lock);
+   showStatus()
+  };
+  new MutationObserver(update).observe(host,{childList:true});update();
+  if(failedMemory&&typeof notify==='function')notify('设备未能记住钥匙，下次请重新输入')
+ }
+ const channel=typeof BroadcastChannel==='function'?new BroadcastChannel(keyStore):null;
+ if(channel)channel.onmessage=e=>{if(e.data==='lock'&&active)location.reload()};
+ function showStatus(){
+  const line=document.querySelector('#panel [data-offline]');
+  if(line)line.textContent=(home?'主屏幕':'浏览器')+' · '+labels[cacheState]
+ }
+ function flag(s,pop=false){
+  clearTimeout(timer);const changed=cacheState!==s;
+  cacheState=s;document.documentElement.dataset.cache=s;showStatus();
+  if(changed&&pop&&typeof notify==='function'&&!opening&&!sheet.open)notify(labels[s])
+ }
+ function pending(){
+  clearTimeout(timer);timer=setTimeout(()=>flag('unavailable'),60000)
+ }
+ function check(){
+  if(!sw?.controller)return;
+  pending();
+  const target=sw.controller;
+  if(target.state!=='activated'){
+   target.addEventListener('statechange',()=>{if(sw.controller===target&&target.state==='activated')check()},{once:true});
+   return
+  }
+  try{target.postMessage('salon:verify')}catch{flag('unavailable')}
+ }
+ function startOffline(){
+  if(!sw||!('caches' in window)){flag('unavailable');return}
+  flag('preparing');
+  sw.addEventListener('message',ev=>{
+   if(ev.source!==sw.controller||ev.data?.type!=='salon:saved')return;
+   if(!ev.data.ok){flag('unavailable',true);return}
+   if(ev.data.tag!==cfg.release){flag('updated',true);return}
+   let first=!asked;
+   try{
+    const key=keyStore+(home?' offline home':' offline web');
+    first=localStorage.getItem(key)!==cfg.release;
+    if(first)localStorage.setItem(key,cfg.release)
+   }catch{}
+   flag('ready',first&&!failedMemory);
+   if(!asked&&saved&&navigator.standalone===true&&navigator.storage?.persist)navigator.storage.persist().catch(()=>{});
+   asked=true
+  });
+  sw.addEventListener('controllerchange',check);
+  let reg,last=Date.now();
+  function install(){
+   pending();if(sw.controller)check();
+   sw.register('./sw.js',{scope:'./',updateViaCache:'none'}).then(r=>{
+    reg=r;
+    const watch=w=>{
+     if(!w)return;
+     const inspect=()=>{if(w.state==='redundant'&&!sw.controller&&!reg.active)flag('unavailable')};
+     w.addEventListener('statechange',inspect);inspect()
+    };
+    watch(r.installing);r.addEventListener('updatefound',()=>watch(r.installing));check()
+   }).catch(()=>{if(!sw.controller)flag('unavailable')})
+  }
+  function resume(){
+   if(!reg||!sw.controller){install();return}
+   check();
+   if(navigator.onLine!==false&&Date.now()-last>300000){last=Date.now();reg.update().catch(()=>{})}
+  }
+  window.addEventListener('online',resume);
+  document.addEventListener('visibilitychange',()=>{if(!document.hidden)resume()});
+  install()
+ }
+ form.addEventListener('submit',async e=>{
+  e.preventDefault();if(busy||active)return;
+  try{const input=field.value;field.value='';const k=await enterKey(input);await boot(k,remember.checked,false)}
+  catch{promptUser('此浏览器暂不支持解锁，请改用新版 Safari。',true)}
+ });
+ async function init(){
+  if(!isSecureContext||!crypto.subtle||typeof DecompressionStream==='undefined'||location.protocol==='file:'){
+   alertUser('请在新版 Safari 或 Chrome 中打开正式 HTTPS 网址。',true);return
+  }
+  try{
+   const k=await vault('read');
+   if(k){await boot(k,true,true);return}
+  }catch{remember.checked=false}
+  promptUser('只填游戏钥匙，无需账号密码。')
+ }
+ window.addEventListener('pagehide',()=>{field.value=''});
+ window.addEventListener('pageshow',async e=>{
+  if(!e.persisted||!active)return;
+  if(!saved||!(await vault('read').catch(()=>false)))location.reload()
+ });
+ init()
+})();
+</script>
+</body>
+</html>
